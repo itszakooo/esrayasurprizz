@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Esra ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+a{
+    text-decoration: none;
+}
+body{
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(-45deg,#0f172a,#1e293b,#7c3aed,#ec4899);
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.card{
+    text-align:center;
+    color:white;
+    padding:50px;
+    border-radius:30px;
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,0.08);
+    box-shadow:0 0 50px rgba(255,255,255,0.15);
+    max-width:700px;
+}
+
+.name{
+    font-size:70px;
+    font-weight:600;
+    letter-spacing:4px;
+    text-shadow:0 0 20px #fff,
+                0 0 40px #ff69b4,
+                0 0 80px #ff69b4;
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+    50%{transform:scale(1.05);}
+}
+
+.text{
+    margin-top:25px;
+    font-size:24px;
+    line-height:1.8;
+    opacity:0;
+    animation:show 3s forwards;
+    animation-delay:1s;
+}
+
+@keyframes show{
+    to{
+        opacity:1;
+    }
+}
+
+.heart{
+    position:absolute;
+    color:white;
+    animation:float linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    20%{
+        opacity:1;
+    }
+    to{
+        transform:translateY(-120px);
+        opacity:0;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <div class="name">ℰ𝒮ℛ𝒜𝒜ℳ <a href="https://itszakooo.github.io/esrayasurpriz/">❤️</a></div>
+
+    <div class="text">
+        Uşaqlar günün mübarək bebisimm.<br><br>
+
+        Nice mutlu bayramlaraa<br>
+        <3 <br><br>
+
+        ✨ 1 İyunun Mübarək ✨
+    </div>
+</div>
+
+<script>
+for(let i=0;i<80;i++){
+    let h=document.createElement("div");
+    h.innerHTML="❤";
+    h.className="heart";
+    h.style.left=Math.random()*100+"vw";
+    h.style.fontSize=(15+Math.random()*25)+"px";
+    h.style.animationDuration=(5+Math.random()*10)+"s";
+    h.style.animationDelay=Math.random()*5+"s";
+    document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
